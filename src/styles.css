@@ -1,0 +1,142 @@
+/* The --aic-* colours come from AI Connect's stylesheet and follow the light or dark system setting. */
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--aic-ground);
+  color: var(--aic-ink);
+}
+
+main {
+  max-width: 1040px;
+  margin: 0 auto;
+  /* The bottom space keeps the floating chat button from covering the last card. */
+  padding: 24px 16px 112px;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+:focus-visible {
+  outline: 3px solid var(--aic-focus);
+  outline-offset: 2px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filters label {
+  display: grid;
+  flex: 1 1 200px;
+  gap: 4px;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--aic-muted);
+  border-radius: 8px;
+  background: var(--aic-surface);
+  color: inherit;
+  /* 16px or more stops iPhones zooming in when a field is focused. */
+  font: inherit;
+  font-weight: 400;
+}
+
+.count {
+  color: var(--aic-muted);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  height: 100%;
+  padding: 16px;
+  border: 1px solid var(--aic-border);
+  border-radius: 12px;
+  background: var(--aic-surface);
+}
+
+.card h3 {
+  margin: 4px 0 8px;
+}
+
+.card-level {
+  margin: 0;
+  color: var(--aic-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.card-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 16px 0 12px;
+}
+
+.card-facts dt {
+  color: var(--aic-muted);
+  font-size: 0.8125rem;
+}
+
+.card-facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.card-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card-topics li {
+  padding: 2px 10px;
+  border: 1px solid var(--aic-border);
+  border-radius: 999px;
+  font-size: 0.8125rem;
+}
+
+.notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid var(--aic-border);
+  border-radius: 12px;
+  background: var(--aic-surface);
+}
+
+.notice p {
+  flex: 1 1 260px;
+  margin: 0;
+}
